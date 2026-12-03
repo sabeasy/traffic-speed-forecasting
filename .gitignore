@@ -1,0 +1,25 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Trained model files
+results/models/*
+*.pth
+*.pt
+
+# Environment variables and secrets
+.env
+
+# VS Code settings
+.vscode/
