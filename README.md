@@ -34,4 +34,4 @@ METR-LA traffic dataset.
 
 ## Project Status
 
-Initial development and environment setup completed. Data acquisition and exploratory analysis are upcoming.
+Initial development and environment setup completed. Data acquisition and exploratory analysis is going on.
